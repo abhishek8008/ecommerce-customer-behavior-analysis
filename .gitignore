@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Data files (uncomment if you don't want to track data)
+# data/raw/*
+# data/processed/*
+
+# Output files
+outputs/figures/*
+outputs/reports/*
+outputs/models/*
+!outputs/*/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# PyCharm
+.idea/
+
+# Credentials
+*.csv
+*.xlsx
+*.xls
+# But allow example data
+!data/raw/sample_data.csv
